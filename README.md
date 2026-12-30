@@ -37,7 +37,7 @@ I turn complex customer and technical problems into products people use and busi
 I stay hands-on across discovery, prioritization, delivery, launch, and iteration. I care about product decisions that are clear, measurable, and operationally realistic.
 
 ## Tooling I use
-Hermes, Claude, Notion, and Obsidian for practical workflows, context management, and product exploration.
+Hermes, Claude, Open code, Open bot, Notion, and Obsidian for practical workflows, context management, and product exploration.
 
 ## Contact
 - Email: natarajan.nirmalraj@gmail.com
